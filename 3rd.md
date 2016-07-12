@@ -12,3 +12,4 @@
 2. apple
 3. orange  
 ![hogehoge](image/hogehoge.jpg "hogehoge")
+![hogehoge2](https://github.com/ITEX-01/Endo/wiki/image/hogehoge.jpg)
